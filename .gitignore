@@ -1,0 +1,29 @@
+# General
+.env
+.env.local
+*.log
+.DS_Store
+
+# Node / Backend
+node_modules/
+dist/
+build/
+coverage/
+
+# Flutter / Frontend
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+/build/
+*.apk
+*.ipa
+
+# Smart Contract
+artifacts/
+cache/
+typechain-types/
+
+# VS Code
+.vscode/
+.idea/
